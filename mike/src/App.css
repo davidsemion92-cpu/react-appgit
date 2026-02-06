@@ -1,0 +1,57 @@
+.app-container {
+  min-height: 100vh;
+  padding: 0 10%;
+}
+
+/* Navbar Styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.logo {
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 1.5rem;
+}
+
+/* Hero Section */
+.hero {
+  margin-top: 10vh;
+  text-align: center;
+}
+
+.gradient-text {
+  font-size: 5rem;
+  font-weight: 900;
+  background: linear-gradient(to right, #38bdf8, #818cf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1.1;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: #94a3b8;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+/* Button Styling */
+.primary-btn {
+  background: var(--primary);
+  color: rgb(44, 8, 144);
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.primary-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(100, 108, 255, 0.3);
+}
